@@ -1,0 +1,159 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Appointment | Contact Form</title>
+</head>
+
+<body>
+
+    <header>
+        <h1>Appointment Booking</h1>
+        <p>Fill out the form below to request an appointment.</p>
+
+        <nav>
+            <a href="index.html">Home</a> |
+            <a href="about.html">About Me</a> |
+            <a href="education.html">Education</a> |
+            <a href="journal.html">Journal</a> |
+            <a href="hometown.html">Hometown</a> |
+            <a href="appointment.html">Appointment</a>
+        </nav>
+    </header>
+
+    <hr>
+
+    <main>
+
+        <section>
+            <h2>Contact & Appointment Form</h2>
+
+            <p>
+                Please provide your details and preferred appointment
+                schedule. Make sure the information you enter is correct.
+            </p>
+
+            <form action="#" method="post">
+
+                <fieldset>
+                    <legend><strong>Personal Information</strong></legend>
+
+                    <label for="name">Full Name:</label><br>
+                    <input type="text" id="name" name="name"
+                           placeholder="Enter your full name" required>
+                    <br><br>
+
+                    <label for="college">College / Organization:</label><br>
+                    <input type="text" id="college" name="college"
+                           placeholder="Enter your college name">
+                    <br><br>
+
+                    <label for="age">Age:</label><br>
+                    <input type="number" id="age" name="age"
+                           placeholder="Enter your age" min="1" max="120">
+                    <br><br>
+
+                    <label for="email">Email Address:</label><br>
+                    <input type="email" id="email" name="email"
+                           placeholder="Enter your email address">
+                    <br><br>
+
+                    <label for="phone">Contact Number:</label><br>
+                    <input type="tel" id="phone" name="phone"
+                           placeholder="Enter your phone number" required>
+                    <br><br>
+
+                    <label for="address">Address:</label><br>
+                    <textarea id="address" name="address"
+                              rows="3" cols="35"
+                              placeholder="Enter your address"></textarea>
+                </fieldset>
+
+                <br>
+
+                <fieldset>
+                    <legend><strong>Appointment Details</strong></legend>
+
+                    <label for="date">Preferred Appointment Date:</label><br>
+                    <input type="date" id="date" name="date" required>
+                    <br><br>
+
+                    <label for="time">Preferred Appointment Time:</label><br>
+                    <input type="time" id="time" name="time" required>
+                    <br><br>
+
+                    <label for="purpose">Purpose of Appointment:</label><br>
+                    <select id="purpose" name="purpose" required>
+                        <option value="">-- Select Purpose --</option>
+                        <option value="personal">Personal Discussion</option>
+                        <option value="academic">Academic Discussion</option>
+                        <option value="project">Project Discussion</option>
+                        <option value="career">Career Guidance</option>
+                        <option value="other">Other</option>
+                    </select>
+                    <br><br>
+
+                    <label for="meeting">Meeting Preference:</label><br>
+
+                    <input type="radio" id="online" name="meeting"
+                           value="online">
+                    <label for="online">Online Meeting</label>
+                    <br>
+
+                    <input type="radio" id="physical" name="meeting"
+                           value="physical">
+                    <label for="physical">Physical Meeting</label>
+                    <br><br>
+
+                    <label for="message">Additional Message:</label><br>
+                    <textarea id="message" name="message"
+                              rows="5" cols="40"
+                              placeholder="Write your message or additional details here..."></textarea>
+                </fieldset>
+
+                <br>
+
+                <fieldset>
+                    <legend><strong>Confirmation</strong></legend>
+
+                    <input type="checkbox" id="confirm"
+                           name="confirm" value="yes" required>
+                    <label for="confirm">
+                        I confirm that the information provided is correct.
+                    </label>
+                </fieldset>
+
+                <br>
+
+                <button type="submit">Submit Appointment</button>
+                <button type="reset">Clear Form</button>
+
+            </form>
+        </section>
+
+        <hr>
+
+        <section>
+            <h2>Important Information</h2>
+
+            <ul>
+                <li>Enter accurate personal and contact information.</li>
+                <li>Select your preferred appointment date and time.</li>
+                <li>Provide a clear purpose for your appointment.</li>
+                <li>Submitting this form does not guarantee confirmation.</li>
+            </ul>
+        </section>
+
+    </main>
+
+    <hr>
+
+    <footer>
+        <p>Thank you for your interest!</p>
+        <p>Appointment & Contact Page</p>
+    </footer>
+
+</body>
+</html>

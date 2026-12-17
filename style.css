@@ -1,0 +1,22 @@
+ body { background-color: white; }
+
+ /* .my-description p {
+    color: rgb(230, 23, 23);
+ } */
+/* /* #description p { */
+    /* color: blueviolet; */
+/* } */ 
+
+.my-description {
+    color: rgb(0, 0, 0);
+    width: 75%;
+}
+
+.my-description .samip .comput{
+    color: rgb(7, 255, 19);
+    
+}
+
+.my-description .samip .comput{
+    color: blue;
+}
