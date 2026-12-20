@@ -1,22 +1,52 @@
- body { background-color: white; }
+/* index.html */
+*{
+    margin:0px 5px;
+    padding:0;
+    color:rgb(242, 255, 0);
+    background-color:black;
 
- /* .my-description p {
-    color: rgb(230, 23, 23);
- } */
-/* /* #description p { */
-    /* color: blueviolet; */
-/* } */ 
-
-.my-description {
-    color: rgb(0, 0, 0);
-    width: 75%;
+    /* background-image: url('assets/img/bhaktapur-main.jpg');
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
+    background-attachment: fixed; */
 }
-
-.my-description .samip .comput{
-    color: rgb(7, 255, 19);
     
+/* education.html */
+.hero-content  {
+    color: rgb(255, 255, 255);
+    border: 3px solid rgb(255, 255, 255);
+    margin: 60px;
+    padding: 20px 20px ;
+    /* background-image: url('assets/img/bhaktapur-main.jpg');
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
+    background-attachment: fixed; */
+}
+.hero-content h1{
+    margin:20px;
+    color:aqua;
+    font-family: 'Courier New', Courier, monospace;
 }
 
-.my-description .samip .comput{
-    color: blue;
+.nav{
+    margin:1px;
+    border: 2px solid rgb(255, 255, 255);
+    background-color: rgb(0, 0, 0);
+    padding: 10px;
+    text-align: center;
+}
+
+#header h1, p{
+    margin:10px 20px;
+    padding:20px
+    text-align: center;
+}
+
+#about-website section{
+    margin: 20px;
+    padding: 20px;
+    border: 2px solid rgb(255, 255, 255);
+    background-color: rgb(0, 0, 0);
 }
