@@ -30,7 +30,7 @@
     font-family: 'Courier New', Courier, monospace;
 }
 
-.nav{
+nav{
     margin:1px;
     border: 2px solid rgb(255, 255, 255);
     background-color: rgb(0, 0, 0);
@@ -38,13 +38,21 @@
     text-align: center;
 }
 
-#header h1, p{
+header h1, p{
     margin:10px 20px;
     padding:20px
     text-align: center;
 }
 
 #about-website section{
+    margin: 20px;
+    padding: 20px;
+    border: 2px solid rgb(255, 255, 255);
+    background-color: rgb(0, 0, 0);
+
+}
+
+section{
     margin: 20px;
     padding: 20px;
     border: 2px solid rgb(255, 255, 255);
